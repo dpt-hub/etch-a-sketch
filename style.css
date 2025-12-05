@@ -38,6 +38,11 @@ body {
     height: 85vh;
 }
 
+.grid {
+  width: 6.25%;
+  height: 6.25%;
+}
+
 #leftSide {
   display: flex;
   justify-content: center;
@@ -50,6 +55,8 @@ body {
 }
 
 #drawingBoard {
+  display: flex;
+  flex-wrap: wrap;
   flex-grow: 1;
   width: 80vh;
   height: 85vh;
