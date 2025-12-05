@@ -10,19 +10,27 @@
     <link href="https://fonts.googleapis.com/css2?family=Molle&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div id="header">
-        <p class="molle-regular-italic-side-title">Magic</p>
-        <p class="molle-regular-italic-title">Etch A Sketch©</p>
-        <p class="molle-regular-italic-side-title">Screen</p>
-    </div>
-    <div id="sketchTool">
-        <div id="tools">
-            <button id="pencil"><img src="pencil.png" alt="button with a small pencil vector"></button>
-            <button id="eraser"><img src="eraser.png" alt="button with a small eraser vector"></button>
+    <div id="body">
+        <div id="header">
+            <p class="molle-regular-italic-side-title">Magic</p>
+            <p class="molle-regular-italic-title">Etch A Sketch©</p>
+            <p class="molle-regular-italic-side-title">Screen</p>
         </div>
-        <div id="drawingBoard"></div>
+        <div id="sketchTool">
+            <div id="leftSide">
+                <div id="tools">
+                    <button id="pencil" class="buttons"><img src="pencil.png" alt="button with a small pencil vector"></button>
+                    <button id="eraser" class="buttons"><img src="eraser.png" alt="button with a small eraser vector"></button>
+                </div>
+            </div>
+            <div id="drawingBoard"></div>
+            <div id="rightSide"></div>
+        </div>
+        <div id="footer">
+            <p class="molle-regular-italic-small">Project based on <a href="https://www.theodinproject.com/" rel="noreferrer" class="molle-regular-italic-small">The Odin Project</a></p>
+        </div>
     </div>
-    <div id="footer"></div>
+    
     <script src="script.js"></script>
 </body>
 </html>
