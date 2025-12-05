@@ -1,0 +1,35 @@
+body {
+    color: #191919;
+    background-color: white;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+    background-color: rgb(189, 53, 53);
+    border-radius: 0% 0% 3rem 3rem;
+}   
+
+#sketchTool {
+    display: flex;
+}
+
+.molle-regular-italic-title {
+  font-family: "Molle", cursive;
+  font-weight: 800;
+  font-style: italic;
+  font-size: 4rem;
+  color: white;
+}
+
+.molle-regular-italic-side-title {
+  font-family: "Molle", cursive;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 3rem;
+  color: white;
+}

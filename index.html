@@ -5,17 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Etch-a-sketch</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Molle&display=swap" rel="stylesheet">
 </head>
 <body>
     <div id="header">
-        <p>Magic</p>
-        <p>Etch A Sketch©</p>
-        <p>Screen</p>
+        <p class="molle-regular-italic-side-title">Magic</p>
+        <p class="molle-regular-italic-title">Etch A Sketch©</p>
+        <p class="molle-regular-italic-side-title">Screen</p>
     </div>
     <div id="sketchTool">
-        <div id="tools"></div>
+        <div id="tools">
+            <button id="pencil"><img src="pencil.png" alt="button with a small pencil vector"></button>
+            <button id="eraser"><img src="eraser.png" alt="button with a small eraser vector"></button>
+        </div>
         <div id="drawingBoard"></div>
     </div>
+    <div id="footer"></div>
     <script src="script.js"></script>
 </body>
 </html>
